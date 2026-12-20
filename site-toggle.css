@@ -1,0 +1,27 @@
+/* Personal / Business switch, shown in every page header */
+.aud-toggle { display: inline-flex; margin: 0 auto 0 22px; background: #EEF2F7; border: 1px solid #E5E7EB; border-radius: 999px; padding: 3px; gap: 2px; flex-shrink: 0; }
+.aud-btn { display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px 7px 11px; border-radius: 999px; font: 600 12.5px 'Inter', sans-serif; letter-spacing: 0.03em; color: #4B5563; text-decoration: none; text-transform: none; transition: background .2s, color .2s; white-space: nowrap; }
+.aud-btn svg { width: 16px; height: 16px; flex-shrink: 0; }
+.aud-btn:hover { color: #10233F; }
+.aud-btn.on { background: #10233F; color: #fff; box-shadow: 0 1px 3px rgba(16,35,63,.25); }
+.aud-btn.on svg { color: #F0C24B; }
+nav .logo, .site-nav .logo, .lp-nav .logo { white-space: nowrap; }
+nav ul a, .site-nav ul a { white-space: nowrap; }
+section[id] { scroll-margin-top: 80px; }
+@media (min-width: 901px) and (max-width: 1320px) {
+  nav, .site-nav { padding-left: 28px !important; padding-right: 28px !important; }
+  nav ul, .site-nav ul { gap: 18px !important; }
+  nav ul a, .site-nav ul a { font-size: 12px !important; letter-spacing: .03em !important; }
+  .nav-cta { padding: 10px 14px !important; }
+}
+@media (min-width: 901px) and (max-width: 1180px) {
+  .aud-btn { font-size: 0; gap: 0; padding: 8px 11px; }
+  .aud-btn svg { width: 17px; height: 17px; }
+  .aud-toggle { margin-left: 14px; }
+  nav ul, .site-nav ul { gap: 14px !important; }
+}
+@media (max-width: 900px) {
+  nav, .site-nav, .lp-nav { flex-wrap: wrap; }
+  .aud-toggle { order: 3; width: 100%; margin: 10px 0 0; }
+  .aud-btn { flex: 1; justify-content: center; padding: 8px 10px; }
+}

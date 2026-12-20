@@ -118,17 +118,21 @@ nav ul { display: none; }
 .footer-row { flex-direction: column; gap: 10px; text-align: center; }
 }
 </style>
+<link rel="stylesheet" href="site-toggle.css">
 </head>
 <body>
 
 <!-- NAV -->
 <nav>
 <a href="index.html" class="logo">Rexford <span>Insurance</span></a>
+<div class="aud-toggle" role="group" aria-label="Personal or business"><a href="index.html" class="aud-btn on" aria-current="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>Personal</a><a href="business.html" class="aud-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>Business</a></div>
+
+
 <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
 <ul>
-<li><a href="index.html#life">Life Insurance</a></li>
+<li><a href="life-insurance-strategy.html">Life Insurance</a></li>
 <li><a href="annuity-income-plan.html">Annuities</a></li>
-<li><a href="how-we-help.html">How We Help</a></li>
+<li><a href="how-we-help.html">Family Office</a></li>
 <li><a href="insights.html" class="active">Insights</a></li>
 <li><a href="about.html">About</a></li>
 <li><a href="index.html#contact" class="nav-cta">Get Started</a></li>
@@ -139,7 +143,7 @@ nav ul { display: none; }
 <div class="hero">
 <p class="hero-eyebrow">Rexford Insights</p>
 <h1>Know more. <em>Risk less.</em></h1>
-<p>Practical guidance on life insurance and annuity planning for families and business owners — written to help you make the decision, not defer it.</p>
+<p>Practical guidance on life insurance, retirement income, commercial insurance, and risk management for families, business owners, and the people who run organizations.</p>
 </div>
 
 <!-- FILTERS -->
@@ -148,6 +152,7 @@ nav ul { display: none; }
 <button onclick="filterPosts('life')" class="filter-btn" data-filter="life">Life Insurance</button>
 <button onclick="filterPosts('annuities')" class="filter-btn" data-filter="annuities">Annuities</button>
 <button onclick="filterPosts('estate')" class="filter-btn" data-filter="estate">Trust &amp; Estate</button>
+<button onclick="filterPosts('business')" class="filter-btn" data-filter="business">Business &amp; Risk</button>
 </div>
 
 <!-- FEATURED -->
@@ -217,13 +222,126 @@ nav ul { display: none; }
 <a href="premium-financing-california.html" class="blog-cta">Read the Insight →</a>
 </div>
 
-<div class="blog-card" data-category="life">
+<div class="blog-card" data-category="life business">
 <span class="blog-tag">Life Insurance</span>
 <h3 class="blog-title">Buy-Sell Insurance for Business Owners</h3>
 <p class="blog-excerpt">A buy-sell agreement without funding is a legal document that creates conflict instead of resolving it.</p>
 <a href="buy-sell-insurance.html" class="blog-cta">Read the Insight →</a>
 </div>
 
+
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Healthcare</span>
+<h3 class="blog-title">FTCA Covers Your Malpractice. Here's What It Doesn't Cover.</h3>
+<p class="blog-excerpt">For FQHCs and community clinics: gap coverage, cyber, crime, D&amp;O, and mobile units, built around your FTCA deeming.</p>
+<a href="community-health-center-insurance.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Senior Care</span>
+<h3 class="blog-title">Senior Care Liability Insurance in California</h3>
+<p class="blog-excerpt">Liability programs for assisted living, memory care, skilled nursing, and board and care operators, including help after a nonrenewal.</p>
+<a href="senior-care-liability-insurance.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Employee Benefits</span>
+<h3 class="blog-title">Healthcare Coverage Built Around Your People</h3>
+<p class="blog-excerpt">Group health, dental, and vision for businesses with 5 to 500 employees, structured for retention and reviewed every year.</p>
+<a href="employee-benefits.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Risk Management</span>
+<h3 class="blog-title">Fractional Risk Management in 2026</h3>
+<p class="blog-excerpt">Nuclear verdicts and litigation financing have changed the claims environment. Here's what outside risk oversight actually does.</p>
+<a href="fractional-risk-management.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Hard-to-Place</span>
+<h3 class="blog-title">Commercial Insurance Built for Complex Risk</h3>
+<p class="blog-excerpt">Multi-state programs, layered limits, and specialty market access for businesses that have outgrown a regional broker.</p>
+<a href="excess-broker-national.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Commercial</span>
+<h3 class="blog-title">Does Your California Business Have a Commercial Umbrella?</h3>
+<p class="blog-excerpt">What an umbrella costs, what it covers, and why $1M in liability isn't enough anymore.</p>
+<a href="commercial-umbrella-california.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Cyber</span>
+<h3 class="blog-title">AI Cyber Insurance: Your Business Is Already Exposed</h3>
+<p class="blog-excerpt">AI tools are inside your business whether you deployed them or not. Here's what your cyber policy needs to cover.</p>
+<a href="ai-cyber-insurance.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Commercial</span>
+<h3 class="blog-title">The Coverage Gap Costing Business Owners Millions</h3>
+<p class="blog-excerpt">Having a policy and being covered are different things. How classification gaps quietly expose a business.</p>
+<a href="coverage-gap.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Risk Management</span>
+<h3 class="blog-title">"We're Covered." Are You Sure About That?</h3>
+<p class="blog-excerpt">Having insurance and having structure aren't the same. The gap between them is where claims get complicated.</p>
+<a href="were-covered.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Risk Management</span>
+<h3 class="blog-title">You're Already Managing Risk. Just Not With an Insurance Lens.</h3>
+<p class="blog-excerpt">Contracts, hires, and acquisitions create exposure every day. Insurance is rarely in the room when those decisions get made.</p>
+<a href="risk-management-arm.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Risk Management</span>
+<h3 class="blog-title">Situational Awareness Is Your Best Insurance</h3>
+<p class="blog-excerpt">Most claims were preventable. Losses start in the gap between what's supposed to happen and what actually happens.</p>
+<a href="situational-awareness.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Real Estate</span>
+<h3 class="blog-title">California Real Estate, Properly Protected</h3>
+<p class="blog-excerpt">Insurance exposures for California investors, commercial property owners, and families that most brokers aren't set up to handle.</p>
+<a href="real-estate-insurance-california.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Senior Care</span>
+<h3 class="blog-title">Is Workers' Comp Quietly Draining Your Margins?</h3>
+<p class="blog-excerpt">One of the largest and most controllable costs for California senior living operators, and what the best ones do differently.</p>
+<a href="senior-living-workers-comp.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Senior Care</span>
+<h3 class="blog-title">When Senior Living Operations Drift</h3>
+<p class="blog-excerpt">Operational drift is quiet and expensive. It shows up in claims before it shows up on your radar.</p>
+<a href="senior-living-operations-drift.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Employee Benefits</span>
+<h3 class="blog-title">Job Lock Is Real</h3>
+<p class="blog-excerpt">Millions of Californians stay in jobs for the health insurance. What that means for how businesses design benefits.</p>
+<a href="job-lock-health-insurance-california.html" class="blog-cta">Read the Insight →</a>
+</div>
+
+<div class="blog-card" data-category="business">
+<span class="blog-tag">Liability</span>
+<h3 class="blog-title">Big Tobacco Called. It Wants to Warn You About Big Tech.</h3>
+<p class="blog-excerpt">How the tobacco litigation playbook is reshaping tech liability, and what it means for your business.</p>
+<a href="big-tobacco-big-tech.html" class="blog-cta">Read the Insight →</a>
+</div>
 </div>
 
 <!-- CTA STRIP -->
@@ -261,6 +379,7 @@ cards.forEach(function(card) {
 card.style.display = (category === 'all' || card.dataset.category.indexOf(category) !== -1) ? 'flex' : 'none';
 });
 }
+(function(){var t=new URLSearchParams(location.search).get('topic');if(t&&document.querySelector('[data-filter="'+t+'"]'))filterPosts(t);if(t==='business'){var b=document.querySelectorAll('.aud-btn');b[0].classList.remove('on');b[1].classList.add('on');}})();
 document.querySelector('.hamburger').addEventListener('click', function() {
 document.querySelector('nav ul').classList.toggle('open');
 });
